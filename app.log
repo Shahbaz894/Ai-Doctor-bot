@@ -1,0 +1,68 @@
+2025-01-28 23:31:43,182 - INFO - Logging is set up.
+2025-01-28 23:31:43,183 - INFO - Environment loaded and GROQ_API_KEY is set.
+2025-01-28 23:31:43,203 - INFO - Logging is set up.
+2025-01-28 23:31:43,315 - INFO - Adjusting for ambient noise...
+2025-01-28 23:31:44,313 - INFO - Start speaking now...
+2025-01-28 23:31:47,223 - INFO - Recording complete.
+2025-01-28 23:31:47,361 - INFO - Audio saved to patient_voice_test_for_patient.mp3
+2025-01-28 23:31:47,532 - INFO - Groq client initialized.
+2025-01-28 23:31:47,541 - INFO - Transcribing audio from patient_voice_test_for_patient.mp3 using whisper-large-v3 model.
+2025-01-28 23:31:49,540 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-01-28 23:31:49,604 - INFO - Transcription complete.
+2025-01-28 23:31:49,604 - INFO - Transcription result:  Thank you.
+2025-01-28 23:31:49,639 - INFO - Logging is set up.
+2025-01-28 23:31:49,639 - INFO - Converting text to speech using gTTS...
+2025-01-28 23:31:50,611 - INFO - Audio saved to gtts_testing.mp3
+2025-01-28 23:31:51,121 - INFO - Logging is set up.
+2025-01-28 23:31:51,377 - INFO - Launching Gradio interface...
+2025-01-28 23:31:51,725 - INFO - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-01-28 23:31:51,769 - INFO - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-01-28 23:31:52,508 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-01-28 23:32:29,136 - INFO - Processing input audio file...
+2025-01-28 23:32:29,605 - INFO - Groq client initialized.
+2025-01-28 23:32:29,606 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:32:29,607 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:33:12,902 - INFO - Processing input audio file...
+2025-01-28 23:33:13,291 - INFO - Groq client initialized.
+2025-01-28 23:33:13,293 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:33:13,293 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:36:01,117 - INFO - Processing input audio file...
+2025-01-28 23:36:01,293 - INFO - Groq client initialized.
+2025-01-28 23:36:01,293 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:36:01,294 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:36:09,793 - INFO - Gradio interface launched successfully.
+2025-01-28 23:36:20,045 - INFO - Logging is set up.
+2025-01-28 23:36:20,045 - INFO - Environment loaded and GROQ_API_KEY is set.
+2025-01-28 23:36:20,086 - INFO - Logging is set up.
+2025-01-28 23:36:20,101 - INFO - Logging is set up.
+2025-01-28 23:36:20,102 - INFO - Converting text to speech using gTTS...
+2025-01-28 23:36:21,265 - INFO - Audio saved to gtts_testing.mp3
+2025-01-28 23:36:21,794 - INFO - Logging is set up.
+2025-01-28 23:36:22,056 - INFO - Launching Gradio interface...
+2025-01-28 23:36:22,378 - INFO - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-01-28 23:36:22,411 - INFO - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-01-28 23:36:23,255 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-01-28 23:36:44,158 - INFO - Processing input audio file...
+2025-01-28 23:36:44,545 - INFO - Groq client initialized.
+2025-01-28 23:36:44,545 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:36:44,547 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:37:24,425 - INFO - Processing input audio file...
+2025-01-28 23:37:24,622 - INFO - Groq client initialized.
+2025-01-28 23:37:24,623 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:37:24,623 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:37:26,815 - INFO - Processing input audio file...
+2025-01-28 23:37:27,021 - INFO - Groq client initialized.
+2025-01-28 23:37:27,022 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:37:27,022 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:37:28,332 - INFO - Processing input audio file...
+2025-01-28 23:37:28,666 - INFO - Groq client initialized.
+2025-01-28 23:37:28,666 - ERROR - Error during transcription: expected str, bytes or os.PathLike object, not NoneType
+2025-01-28 23:37:28,667 - ERROR - Error occurred while processing inputs: expected str, bytes or os.PathLike object, not NoneType
+2025-01-29 18:20:48,525 - INFO - Logging is set up.
+2025-01-29 18:20:48,526 - INFO - Converting text to speech using gTTS...
+2025-01-29 18:20:49,583 - INFO - Audio saved to gtts_testing.mp3
+2025-01-29 18:20:51,201 - INFO - Converting text to speech using ElevenLabs...
+2025-01-29 18:20:52,360 - INFO - HTTP Request: GET https://api.elevenlabs.io/v1/voices?show_legacy=true "HTTP/1.1 200 OK"
+2025-01-29 18:20:53,058 - INFO - HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/9BWtsMINqrJLrRacOk9x?optimize_streaming_latency=0&output_format=mp3_22050_32 "HTTP/1.1 200 OK"
+2025-01-29 18:20:53,073 - INFO - Audio saved to elevenlabs_testing_autoplay.mp3
+2025-01-29 18:20:53,599 - INFO - Audio played on Windows system.

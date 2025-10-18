@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "gcc", 
+            "args": [
+                "-o", 
+                "portaudio_test.exe", 
+                "portaudio_test.c", 
+                "-Ipath/to/portaudio/include", 
+                "-Lpath/to/portaudio/lib", 
+                "-lportaudio" 
+            ],
+            "options": {
+                "cwd": "${fileDirname}" 
+            },
+            "problemMatcher": []
+        }
+    ]
+}

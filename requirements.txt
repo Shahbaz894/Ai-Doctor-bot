@@ -1,0 +1,8 @@
+langchain-community
+python-dotenv
+SpeechRecognition
+gtts
+elevenlabs
+pyhub
+phaudio
+gradio
